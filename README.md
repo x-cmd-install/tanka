@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,695 · **Forks**: 197 · **Open issues**: 397 · **Contributors**: 187
+- **Stars**: 2,694 · **Forks**: 197 · **Open issues**: 397 · **Contributors**: 188
 
 ## Totals (cumulative)
 
-- **Releases**: 83 · **Merged PRs**: 1626 · **Open PRs**: 33 · **Closed issues**: 357 · **Open issues**: 40 · **Commits**: 1666
+- **Releases**: 83 · **Merged PRs**: 1626 · **Open PRs**: 34 · **Closed issues**: 357 · **Open issues**: 40 · **Commits**: 1666
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 5 | 20 | 0 | 1 | 5 |
-| last60d | 2026-10-02 | 6 | 49 | 24 | 0 | 2 | 51 |
-| 90d | 2026-09-02 | 8 | 100 | 27 | 1 | 3 | 112 |
-| last180d | 2026-06-04 | 13 | 240 | 30 | 3 | 4 | 258 |
-| 360d | 2025-12-06 | 18 | 472 | 32 | 8 | 6 | 464 |
-| last720d | 2024-12-11 | 30 | 915 | 33 | 16 | 15 | 924 |
+| 30d | 2026-11-02 | 1 | 5 | 21 | 0 | 0 | 5 |
+| last60d | 2026-10-03 | 6 | 49 | 25 | 0 | 2 | 51 |
+| 90d | 2026-09-03 | 8 | 100 | 28 | 1 | 3 | 112 |
+| last180d | 2026-06-05 | 13 | 240 | 31 | 3 | 4 | 258 |
+| 360d | 2025-12-07 | 18 | 471 | 33 | 7 | 6 | 464 |
+| last720d | 2024-12-12 | 30 | 914 | 34 | 16 | 15 | 918 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for tanka lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:45:36Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:05:56Z._
