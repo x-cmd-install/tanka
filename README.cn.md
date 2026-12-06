@@ -58,12 +58,12 @@ x install tanka
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 3 | 17 | 0 | 0 | 5 |
-| last60d | 2026-10-06 | 5 | 42 | 25 | 0 | 2 | 51 |
-| 90d | 2026-09-06 | 8 | 100 | 28 | 1 | 3 | 112 |
-| last180d | 2026-06-08 | 13 | 240 | 31 | 3 | 4 | 258 |
-| 360d | 2025-12-10 | 18 | 466 | 33 | 7 | 6 | 464 |
-| last720d | 2024-12-15 | 30 | 914 | 34 | 16 | 15 | 917 |
+| 30d | 2026-11-06 | 1 | 3 | 17 | 0 | 0 | 5 |
+| last60d | 2026-10-07 | 5 | 39 | 25 | 0 | 2 | 51 |
+| 90d | 2026-09-07 | 8 | 100 | 28 | 1 | 3 | 112 |
+| last180d | 2026-06-09 | 13 | 240 | 31 | 3 | 4 | 258 |
+| 360d | 2025-12-11 | 18 | 466 | 33 | 7 | 6 | 464 |
+| last720d | 2024-12-16 | 30 | 906 | 34 | 16 | 15 | 917 |
 
 ## Release 资产
 
@@ -76,17 +76,6 @@ x install tanka
 | [tk-linux-arm64](https://github.com/grafana/tanka/releases/download/v0.40.2/tk-linux-arm64) | 19.6 MiB | `native/linux/arm64` |
 | [tk-windows-amd64.exe](https://github.com/grafana/tanka/releases/download/v0.40.2/tk-windows-amd64.exe) | 21.7 MiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/tanka) 上共有 **17** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**14** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `0.36.3` | ⚠️ outdated |
-| Homebrew | `0.40.2` | ✅ latest |
-| Nix unstable | `0.40.1` | ⚠️ outdated |
-| Alpine edge | `0.39.1` | ⚠️ outdated |
-
 ## 改进这些数据
 
 tanka 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `tanka` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -96,4 +85,4 @@ tanka 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261205.yml` · 2026-12-05T07:56:20Z._
+_数据快照: `data/card/261206.yml` · 2026-12-06T07:50:53Z._
