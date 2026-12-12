@@ -14,11 +14,11 @@ x install tanka
 
 ## Code insight
 
-Total: **18,717** lines of code across **266** files in the top 5 languages.
+Total: **18,915** lines of code across **267** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 13,653 | 1,333 | 2,456 | 135 |
+| Go | 13,851 | 1,356 | 2,482 | 136 |
 | Yaml | 3,610 | 1 | 996 | 4 |
 | Jsonnet | 705 | 20 | 28 | 98 |
 | Json | 249 | 0 | 0 | 25 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,692 · **Forks**: 195 · **Open issues**: 397 · **Contributors**: 187
+- **Stars**: 2,692 · **Forks**: 195 · **Open issues**: 397 · **Contributors**: 188
 
 ## Totals (cumulative)
 
-- **Releases**: 83 · **Merged PRs**: 1629 · **Open PRs**: 33 · **Closed issues**: 357 · **Open issues**: 40 · **Commits**: 1669
+- **Releases**: 83 · **Merged PRs**: 1630 · **Open PRs**: 32 · **Closed issues**: 358 · **Open issues**: 39 · **Commits**: 1670
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 5 | 15 | 0 | 0 | 6 |
-| last60d | 2026-10-12 | 4 | 32 | 22 | 0 | 2 | 39 |
-| 90d | 2026-09-12 | 8 | 101 | 27 | 1 | 3 | 112 |
-| last180d | 2026-06-14 | 13 | 239 | 30 | 3 | 3 | 251 |
-| 360d | 2025-12-16 | 18 | 469 | 32 | 7 | 6 | 467 |
-| last720d | 2024-12-21 | 29 | 906 | 33 | 16 | 15 | 908 |
+| 30d | 2026-11-12 | 1 | 6 | 14 | 0 | 0 | 7 |
+| last60d | 2026-10-13 | 4 | 29 | 21 | 0 | 2 | 40 |
+| 90d | 2026-09-13 | 8 | 102 | 26 | 1 | 3 | 113 |
+| last180d | 2026-06-15 | 13 | 240 | 29 | 3 | 3 | 252 |
+| 360d | 2025-12-17 | 18 | 470 | 31 | 7 | 6 | 468 |
+| last720d | 2024-12-22 | 29 | 907 | 32 | 17 | 14 | 909 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for tanka lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:44:04Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:11:27Z._
