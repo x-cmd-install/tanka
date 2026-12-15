@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 83 · **Merged PRs**: 1632 · **Open PRs**: 31 · **Closed issues**: 358 · **Open issues**: 39 · **Commits**: 1672
+- **Releases**: 83 · **Merged PRs**: 1632 · **Open PRs**: 32 · **Closed issues**: 358 · **Open issues**: 39 · **Commits**: 1672
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 7 | 12 | 0 | 0 | 9 |
-| last60d | 2026-10-15 | 4 | 31 | 20 | 0 | 2 | 41 |
-| 90d | 2026-09-15 | 7 | 100 | 25 | 1 | 3 | 86 |
-| last180d | 2026-06-17 | 13 | 230 | 28 | 3 | 3 | 235 |
-| 360d | 2025-12-19 | 18 | 472 | 30 | 7 | 6 | 470 |
-| last720d | 2024-12-24 | 29 | 909 | 31 | 17 | 14 | 911 |
+| 30d | 2026-11-15 | 0 | 7 | 13 | 0 | 0 | 9 |
+| last60d | 2026-10-16 | 4 | 31 | 21 | 0 | 2 | 41 |
+| 90d | 2026-09-16 | 7 | 95 | 26 | 1 | 3 | 86 |
+| last180d | 2026-06-18 | 12 | 226 | 29 | 3 | 3 | 235 |
+| 360d | 2025-12-20 | 18 | 472 | 31 | 7 | 6 | 470 |
+| last720d | 2024-12-25 | 29 | 909 | 32 | 17 | 14 | 911 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for tanka lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T16:14:31Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:35:36Z._
