@@ -14,11 +14,11 @@ x install tanka
 
 ## Code insight
 
-Total: **18,946** lines of code across **267** files in the top 5 languages.
+Total: **19,094** lines of code across **268** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 13,882 | 1,357 | 2,488 | 136 |
+| Go | 14,030 | 1,367 | 2,505 | 137 |
 | Yaml | 3,610 | 1 | 996 | 4 |
 | Jsonnet | 705 | 20 | 28 | 98 |
 | Json | 249 | 0 | 0 | 25 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.40.2` (2026-11-12)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-18
 - **Assets in release**: 6
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 83 · **Merged PRs**: 1633 · **Open PRs**: 31 · **Closed issues**: 359 · **Open issues**: 39 · **Commits**: 1673
+- **Releases**: 83 · **Merged PRs**: 1634 · **Open PRs**: 30 · **Closed issues**: 359 · **Open issues**: 39 · **Commits**: 1674
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 8 | 11 | 1 | 0 | 10 |
-| last60d | 2026-10-19 | 4 | 32 | 20 | 1 | 2 | 42 |
-| 90d | 2026-09-19 | 7 | 77 | 23 | 1 | 3 | 87 |
-| last180d | 2026-06-21 | 12 | 226 | 28 | 4 | 3 | 236 |
-| 360d | 2025-12-23 | 18 | 473 | 30 | 8 | 6 | 471 |
-| last720d | 2024-12-28 | 29 | 910 | 31 | 18 | 14 | 912 |
+| 30d | 2026-11-19 | 0 | 8 | 11 | 1 | 0 | 11 |
+| last60d | 2026-10-20 | 4 | 32 | 20 | 1 | 2 | 43 |
+| 90d | 2026-09-20 | 7 | 76 | 23 | 1 | 3 | 88 |
+| last180d | 2026-06-22 | 12 | 227 | 27 | 4 | 3 | 237 |
+| 360d | 2025-12-24 | 18 | 474 | 29 | 8 | 6 | 472 |
+| last720d | 2024-12-29 | 29 | 911 | 30 | 18 | 14 | 913 |
 
 ## Release assets
 
@@ -76,6 +76,17 @@ Lowest-scoring checks:
 | [tk-linux-arm64](https://github.com/grafana/tanka/releases/download/v0.40.2/tk-linux-arm64) | 19.6 MiB | `native/linux/arm64` |
 | [tk-windows-amd64.exe](https://github.com/grafana/tanka/releases/download/v0.40.2/tk-windows-amd64.exe) | 21.7 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **17** distros on [repology.org](https://repology.org/project/tanka). **2** are ✅ on the latest upstream release, **13** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.36.3` | ⚠️ outdated |
+| Homebrew | `0.40.2` | ✅ latest |
+| Nix unstable | `0.40.2` | ✅ latest |
+| Alpine edge | `0.39.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for tanka lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `tanka` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -85,4 +96,4 @@ Install metadata for tanka lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:27:43Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:16:33Z._
