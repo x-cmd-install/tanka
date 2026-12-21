@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 8 | 11 | 1 | 0 | 11 |
-| last60d | 2026-10-21 | 4 | 26 | 20 | 1 | 2 | 43 |
-| 90d | 2026-09-21 | 7 | 71 | 23 | 1 | 3 | 88 |
-| last180d | 2026-06-23 | 12 | 226 | 27 | 4 | 3 | 237 |
-| 360d | 2025-12-25 | 18 | 474 | 29 | 8 | 6 | 472 |
-| last720d | 2024-12-30 | 29 | 909 | 30 | 18 | 14 | 913 |
+| 30d | 2026-11-21 | 0 | 8 | 11 | 1 | 0 | 8 |
+| last60d | 2026-10-22 | 3 | 26 | 20 | 1 | 2 | 21 |
+| 90d | 2026-09-22 | 6 | 68 | 23 | 1 | 3 | 67 |
+| last180d | 2026-06-24 | 11 | 226 | 27 | 4 | 3 | 235 |
+| 360d | 2025-12-26 | 18 | 474 | 29 | 8 | 6 | 472 |
+| last720d | 2024-12-31 | 29 | 909 | 30 | 18 | 14 | 913 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for tanka lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:05:55Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:44:12Z._
