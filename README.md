@@ -14,13 +14,13 @@ x install tanka
 
 ## Code insight
 
-Total: **19,094** lines of code across **268** files in the top 5 languages.
+Total: **19,359** lines of code across **274** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 14,030 | 1,367 | 2,505 | 137 |
-| Yaml | 3,610 | 1 | 996 | 4 |
-| Jsonnet | 705 | 20 | 28 | 98 |
+| Go | 14,137 | 1,373 | 2,514 | 138 |
+| Yaml | 3,760 | 1 | 1,030 | 4 |
+| Jsonnet | 713 | 20 | 28 | 103 |
 | Json | 249 | 0 | 0 | 25 |
 | TypeScript | 243 | 19 | 13 | 4 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.40.2` (2026-11-12)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-22
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 2,692 · **Forks**: 195 · **Open issues**: 398 · **Contributors**: 189
+- **Stars**: 2,692 · **Forks**: 196 · **Open issues**: 398 · **Contributors**: 190
 
 ## Totals (cumulative)
 
-- **Releases**: 83 · **Merged PRs**: 1634 · **Open PRs**: 31 · **Closed issues**: 359 · **Open issues**: 39 · **Commits**: 1674
+- **Releases**: 83 · **Merged PRs**: 1640 · **Open PRs**: 27 · **Closed issues**: 363 · **Open issues**: 35 · **Commits**: 1680
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 8 | 12 | 1 | 0 | 8 |
-| last60d | 2026-10-23 | 3 | 25 | 21 | 1 | 2 | 21 |
-| 90d | 2026-09-23 | 6 | 66 | 24 | 1 | 3 | 67 |
-| last180d | 2026-06-25 | 11 | 226 | 28 | 4 | 3 | 235 |
-| 360d | 2025-12-27 | 18 | 474 | 30 | 8 | 6 | 472 |
-| last720d | 2025-01-01 | 29 | 909 | 31 | 18 | 14 | 913 |
+| 30d | 2026-11-23 | 0 | 9 | 8 | 1 | 0 | 14 |
+| last60d | 2026-10-24 | 3 | 26 | 17 | 2 | 1 | 27 |
+| 90d | 2026-09-24 | 6 | 71 | 20 | 2 | 1 | 73 |
+| last180d | 2026-06-26 | 11 | 230 | 24 | 5 | 2 | 241 |
+| 360d | 2025-12-28 | 18 | 480 | 26 | 10 | 4 | 478 |
+| last720d | 2025-01-02 | 29 | 914 | 27 | 21 | 11 | 919 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for tanka lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:54:51Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:13:59Z._
