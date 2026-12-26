@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 83 · **Merged PRs**: 1640 · **Open PRs**: 28 · **Closed issues**: 363 · **Open issues**: 35 · **Commits**: 1680
+- **Releases**: 83 · **Merged PRs**: 1640 · **Open PRs**: 29 · **Closed issues**: 363 · **Open issues**: 35 · **Commits**: 1680
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 7 | 7 | 1 | 0 | 14 |
-| last60d | 2026-10-26 | 3 | 26 | 18 | 2 | 1 | 27 |
-| 90d | 2026-09-26 | 6 | 65 | 21 | 2 | 1 | 73 |
-| last180d | 2026-06-28 | 11 | 229 | 25 | 5 | 2 | 241 |
-| 360d | 2025-12-30 | 18 | 480 | 27 | 10 | 4 | 478 |
-| last720d | 2025-01-04 | 28 | 913 | 28 | 20 | 11 | 915 |
+| 30d | 2026-11-26 | 0 | 7 | 7 | 1 | 0 | 14 |
+| last60d | 2026-10-27 | 2 | 24 | 18 | 2 | 1 | 27 |
+| 90d | 2026-09-27 | 6 | 63 | 22 | 2 | 1 | 73 |
+| last180d | 2026-06-29 | 11 | 229 | 26 | 5 | 2 | 241 |
+| 360d | 2025-12-31 | 18 | 480 | 28 | 10 | 4 | 478 |
+| last720d | 2025-01-05 | 28 | 913 | 29 | 20 | 11 | 915 |
 
 ## Release assets
 
@@ -76,17 +76,6 @@ Lowest-scoring checks:
 | [tk-linux-arm64](https://github.com/grafana/tanka/releases/download/v0.40.2/tk-linux-arm64) | 19.6 MiB | `native/linux/arm64` |
 | [tk-windows-amd64.exe](https://github.com/grafana/tanka/releases/download/v0.40.2/tk-windows-amd64.exe) | 21.7 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **19** distros on [repology.org](https://repology.org/project/tanka). **2** are ✅ on the latest upstream release, **14** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.36.3` | ⚠️ outdated |
-| Homebrew | `0.40.2` | ✅ latest |
-| Nix unstable | `0.40.2` | ✅ latest |
-| Alpine edge | `0.39.1` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for tanka lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `tanka` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -96,4 +85,4 @@ Install metadata for tanka lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:05:26Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:57:37Z._
