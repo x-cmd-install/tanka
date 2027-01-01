@@ -14,11 +14,11 @@ x install tanka
 
 ## Code insight
 
-Total: **19,380** lines of code across **274** files in the top 5 languages.
+Total: **19,458** lines of code across **274** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 14,137 | 1,373 | 2,514 | 138 |
+| Go | 14,215 | 1,382 | 2,523 | 138 |
 | Yaml | 3,781 | 1 | 1,036 | 4 |
 | Jsonnet | 713 | 20 | 28 | 103 |
 | Json | 249 | 0 | 0 | 25 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.40.2` (2026-11-12)
-- **Last commit**: 2026-12-30
+- **Last commit**: 2026-12-31
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 2,692 · **Forks**: 199 · **Open issues**: 398 · **Contributors**: 190
+- **Stars**: 2,692 · **Forks**: 200 · **Open issues**: 398 · **Contributors**: 191
 
 ## Totals (cumulative)
 
-- **Releases**: 83 · **Merged PRs**: 1641 · **Open PRs**: 31 · **Closed issues**: 363 · **Open issues**: 35 · **Commits**: 1681
+- **Releases**: 83 · **Merged PRs**: 1642 · **Open PRs**: 30 · **Closed issues**: 363 · **Open issues**: 35 · **Commits**: 1682
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 7 | 9 | 1 | 0 | 15 |
-| last60d | 2026-11-01 | 1 | 19 | 19 | 2 | 0 | 21 |
-| 90d | 2026-10-02 | 6 | 63 | 23 | 2 | 1 | 74 |
-| last180d | 2026-07-04 | 10 | 195 | 28 | 5 | 2 | 199 |
-| 360d | 2026-01-05 | 18 | 481 | 29 | 10 | 4 | 479 |
-| last720d | 2025-01-10 | 28 | 910 | 31 | 20 | 11 | 912 |
+| 30d | 2026-12-02 | 0 | 8 | 7 | 1 | 0 | 16 |
+| last60d | 2026-11-02 | 1 | 20 | 18 | 1 | 0 | 22 |
+| 90d | 2026-10-03 | 6 | 64 | 22 | 2 | 1 | 75 |
+| last180d | 2026-07-05 | 10 | 193 | 27 | 4 | 2 | 200 |
+| 360d | 2026-01-06 | 18 | 482 | 28 | 10 | 4 | 480 |
+| last720d | 2025-01-11 | 28 | 911 | 30 | 20 | 11 | 913 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for tanka lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:27:26Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:59:04Z._
